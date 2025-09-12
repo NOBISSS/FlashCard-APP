@@ -9,18 +9,41 @@
 
 body{
     background-color: #f7f9fd;
+    padding: 10px;
+}
+
+.logo_div{
+    background-color: yellow;
+    width:max-content;
+    
+    position: relative;
+}
+
+.logo_text{
+    position: absolute;
+    font-size: 2vw;
+    color: #f34444;
+}
+
+.spec-text{
+    color: #4caf50;
 }
 
 .container{
     width: 90%;
-    max-width: 992px;
+    max-width: 995px;
     margin: auto;
+    
 }
 
 .add-card-con{
     display: flex;
     justify-content: center;
     padding: 20px 0 30px;
+}
+
+.add-card{
+    box-shadow: 10 10px 30px rgba(0,0,0,0.1);
 }
 
 button{
@@ -108,14 +131,17 @@ button{
     left: 50%;
     padding: 35px 30px;
     border-radius: 10px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    /* box-shadow: 0 10px 30px rgba(0,0,0,0.1); */
+    box-shadow: 0 150px 30px rgba(0,0,0,0.1);
 }
 
 .modal h2{
-    font-size: 36px;
+    font-size: 43px;
     text-align: center;
     color: #2d3140;
     margin-bottom: 50px;
+    border-bottom: 1px solid #2d3140;
+    
 }
 
 .wrapper{
@@ -128,22 +154,29 @@ button{
     color: #f34444;
 }
 
+.close_btn{
+    display: flex;
+    justify-content: end;
+}
+
 #close-btn{
     display: flex;
     justify-content: center;
     font-size: 22px;
-    background-color: #4caf50;
+    background-color: red;
     color: #fff;
-    padding: 12px 20px;
+    padding: 10px 20px;
     border-radius:50%;
     cursor: pointer;
     transition: all 0.3s ease;
+    
 }
 
 label{
     color: #2d3140;
     font-weight: 600;
     margin-bottom: 8px;
+    font-size: 22px;
 }
 
 textarea{
@@ -168,9 +201,12 @@ textarea:focus{
     display: none;
 }
 
+#close-btn:hover{
+    background-color: rgb(198, 9, 9);
+}
+
 .add-card-con button:hover,
 .modal button:hover,
-#close-btn:hover,
 .show-hide-btn:hover{
     background-color: #368339;
 }
@@ -179,6 +215,16 @@ textarea:focus{
     body{
         padding: 10px 0 30px;
     }
+
+    .logo_text{
+        font-size: 5vw;
+        margin-left: 5px;
+    }
+
+    .container{
+        margin: 10px auto;
+    }
+
     .card{
         width: 48%;
     }

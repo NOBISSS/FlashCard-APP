@@ -49,7 +49,7 @@ saveBtn.addEventListener('click',()=>{
         //save the flashcards array to the localstorage
         localStorage.setItem('flashcards',JSON.stringify(flashcards));
         container.classList.remove('hide');
-        errorMessage.classList.remove('hide');
+        errorMessage.classList.add('hide');
         viewList();
         question.value="";
         answer.value="";
@@ -123,7 +123,6 @@ const modifyElement=(element,edit=false)=>{
         flashcards=flashcards.filter(flashcard=>flashcard.id!==id);
         localStorage.setItem('flashcards',JSON.stringify(flashcards));
     }
-
     parentDiv.remove();
 };
 
